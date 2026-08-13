@@ -1,0 +1,6 @@
+{
+  "name": "SwasthyaSetu",
+  "description": "Smart Clinic Management System with ML Simulation, Patient Portal, OPD Queue, Doctor Consultations, Prescriptions & Admin Analytics",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
